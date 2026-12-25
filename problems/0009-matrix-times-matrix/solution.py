@@ -12,6 +12,6 @@ def matrixmul(a:list[list[int|float]],
                     sum += num
                 total.append(sum)
             overall.append(total)
+        return overall
     else:
         return fail
-    return overall
