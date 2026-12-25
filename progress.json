@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T00:02:53.840Z",
+  "generated_at": "2026-12-25T00:03:16.006Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -134,7 +134,7 @@
       "url": "https://www.deep-ml.com/problems/9",
       "path": "problems/0009-matrix-times-matrix",
       "first_solved_at": "2026-12-25T00:02:29.800Z",
-      "last_pushed_at": "2026-12-25T00:02:53.045Z",
+      "last_pushed_at": "2026-12-25T00:03:15.270Z",
       "language": "python",
       "lines": 18
     }
